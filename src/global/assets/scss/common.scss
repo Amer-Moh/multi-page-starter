@@ -1,0 +1,10 @@
+// Common/base styles - loaded on every page
+// This includes all common styles except page-specific styles
+@use "abstracts";
+@use "vendors";
+@use "base";
+@use "layout";
+@use "components";
+@use "sections";
+// Note: pages are NOT included here - they are loaded conditionally
+

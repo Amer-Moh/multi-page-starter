@@ -1,0 +1,295 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/@wordpress/scripts/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/global/assets/scss/editor-style.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************/
+/* ==============================
+   Breakpoints (mobile-first)
+   ============================== */
+/* Up (min-width) */
+/* Down (max-width) */
+:root {
+  --color-primary: #000;
+  --color-secondary: #ccc;
+  --color-light-gray: #f5f5f5;
+  --color-gray-50: #cccccc3d;
+  --color-gray-30: #cccccc50;
+  --primary-font-family: "Readex Pro", sans-serif;
+  --secondary-font-family: "Readex Pro", sans-serif;
+  --font-size-base: 16px;
+  --line-height-body: 1.2;
+  --font-size-body-sm: 1.6rem;
+  --font-size-body-md: 1.8rem;
+  --font-size-body-lg: 2.4rem;
+  --font-size-body: var(--font-size-body-sm);
+  --font-size-s-sm: 1.4rem;
+  --font-size-s-lg: 1.6rem;
+  --font-size-s: var(--font-size-s-sm);
+  --font-size-btn-sm: 1.48rem;
+  --font-size-btn-lg: 2rem;
+  --font-size-btn: var(--font-size-btn-sm);
+  --font-size-h1-sm: 1.8rem;
+  --font-size-h1-md: 2rem;
+  --font-size-h1-lg: 3.5rem;
+  --font-size-h1: var(--font-size-h1-sm);
+  --font-size-h2-sm: 2.2rem;
+  --font-size-h2-md: 2.4rem;
+  --font-size-h2-lg: 2.8rem;
+  --font-size-h2: var(--font-size-h2-sm);
+  --spacing-block-sm: 3rem;
+  --spacing-block-md: 3rem;
+  --spacing-block-lg: 3rem;
+  --spacing-block: var(--spacing-block-sm);
+  --inner-spacing-sm: 2rem;
+  --inner-spacing-md: 2.5rem;
+  --inner-spacing-lg: 3rem;
+  --inner-spacing: var(--inner-spacing-sm);
+  --border-radius-sm: 1rem;
+  --border-radius-lg: 1.5rem;
+  --border-radius: var(--border-radius-sm);
+}
+@media (min-width: 768px) {
+  :root {
+    --font-size-body: var(--font-size-body-md);
+    --font-size-s: var(--font-size-s-sm);
+    --font-size-h1: var(--font-size-h1-md);
+    --font-size-h2: var(--font-size-h2-md);
+    --inner-spacing: var(--inner-spacing-md);
+  }
+}
+@media (min-width: 1024px) {
+  :root {
+    --font-size-body: var(--font-size-body-lg);
+    --font-size-s: var(--font-size-s-lg);
+    --font-size-btn: var(--font-size-btn-lg);
+    --border-radius: var(--border-radius-lg);
+    --font-size-h1: var(--font-size-h1-lg);
+    --font-size-h2: var(--font-size-h2-lg);
+    --spacing-block: var(--spacing-block-lg);
+    --inner-spacing: var(--inner-spacing-lg);
+  }
+}
+section {
+  padding-block: var(--spacing-block);
+}
+section header.main-header {
+  border-bottom: 3px dashed var(--color-secondary);
+}
+section header.main-header h2 strong {
+  transform: translateY(1.5rem);
+  background-color: #fff;
+  display: inline-block;
+  padding-left: 1rem;
+}
+section header.main-header a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section .main-content {
+  padding-block: var(--inner-spacing);
+}
+.container {
+  width: 100%;
+  max-width: 120rem;
+  padding-inline: 1.5rem;
+  margin-inline: auto;
+}
+.container.custom-bg-width {
+  max-width: min(100%, 117rem);
+}
+.hidden-sm {
+  display: none;
+}
+@media (min-width: 768px) {
+  .hidden-sm {
+    display: block;
+  }
+}
+.hidden-md {
+  display: block;
+}
+@media (min-width: 768px) {
+  .hidden-md {
+    display: none;
+  }
+}
+.hidden-lg {
+  display: block;
+}
+@media (min-width: 1024px) {
+  .hidden-lg {
+    display: none;
+  }
+}
+.is-flex {
+  display: flex;
+}
+.is-flex:not(.flex-column) {
+  flex-wrap: wrap;
+}
+@media (min-width: 768px) {
+  .is-flex:not(.flex-column) {
+    flex-wrap: nowrap;
+  }
+}
+.is-flex-md {
+  display: flex;
+}
+.is-flex-md:not(.flex-column) {
+  flex-wrap: wrap;
+}
+@media (min-width: 768px) {
+  .is-flex-md:not(.flex-column) {
+    flex-wrap: nowrap;
+  }
+}
+.is-flex-lg {
+  display: flex;
+}
+.is-flex-lg:not(.flex-column) {
+  flex-wrap: wrap;
+}
+@media (min-width: 1024px) {
+  .is-flex-lg:not(.flex-column) {
+    flex-wrap: nowrap;
+  }
+}
+.flex-row {
+  flex-direction: row;
+}
+.flex-column {
+  flex-direction: column;
+}
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-column-reverse {
+  flex-direction: column-reverse;
+}
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-around {
+  justify-content: space-around;
+}
+.justify-evenly {
+  justify-content: space-evenly;
+}
+.align-start {
+  align-items: flex-start;
+}
+.align-end {
+  align-items: flex-end;
+}
+.align-center {
+  align-items: center;
+}
+.align-baseline {
+  align-items: baseline;
+}
+.align-stretch {
+  align-items: stretch;
+}
+.padding-top-0 {
+  padding-top: 0;
+}
+.padding-bottom-0 {
+  padding-bottom: 0;
+}
+.padding-block-0 {
+  padding-block: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--secondary-font-family);
+}
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: 500;
+  line-height: 1.2;
+}
+h2 {
+  font-size: var(--font-size-h2);
+  color: var(--Deep-Blue);
+  font-weight: 500;
+  line-height: 1.2;
+}
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--secondary-font-family);
+  font-size: var(--font-size-body);
+  line-height: 1.2;
+}
+strong {
+  font-weight: 500;
+}
+p,
+ul li,
+a,
+button,
+span,
+table td,
+table th {
+  font-size: var(--font-size-body);
+  line-height: 1.42;
+  font-weight: 400;
+}
+.elh-hero__container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-block);
+}
+.editor-styles-wrapper * :where(.wp-block) {
+  max-width: 100%;
+}
+.editor-styles-wrapper * {
+  font-family: inherit !important;
+}
+.editor-styles-wrapper * .container {
+  padding: 0;
+}
+.editor-styles-wrapper * h1,
+.editor-styles-wrapper * h2,
+.editor-styles-wrapper * h3,
+.editor-styles-wrapper * h4,
+.editor-styles-wrapper * h5,
+.editor-styles-wrapper * h6 {
+  padding: 0;
+  margin: 0;
+}
+a {
+  outline: none;
+  text-decoration: none;
+  color: inherit;
+}
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+img,
+picture,
+video,
+canvas,
+svg {
+  font-size: 0;
+  display: block;
+  max-width: 100%;
+}
+
+/*# sourceMappingURL=editor-style.min.css.map*/

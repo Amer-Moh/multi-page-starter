@@ -1,0 +1,24 @@
+{
+	"name": "StaticLPs",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"check-engines": "wp-scripts check-engines",
+		"check-licenses": "wp-scripts check-licenses",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"lint:pkg-json": "wp-scripts lint-pkg-json"
+	},
+	"author": "Amer Mohammed",
+	"license": "GPL-3.0",
+	"devDependencies": {
+		"@wordpress/scripts": "^30.17.0",
+		"browserslist": "^4.25.0",
+		"sass": "^1.89.1",
+		"webpack-remove-empty-scripts": "^1.1.1"
+	}
+}

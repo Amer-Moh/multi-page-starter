@@ -1,0 +1,53 @@
+@use "abstracts";
+@use "vendors";
+@use "base/globals";
+@use "base/helpers";
+@use "base/typography";
+@use "components";
+@use "sections";
+
+// Normalize the editor styles
+.editor-styles-wrapper * {
+    :where(.wp-block) {
+        max-width: 100%;
+    }
+
+    font-family: inherit !important;
+
+    .container {
+        padding: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        padding: 0;
+        margin: 0;
+    }
+}
+
+a {
+    outline: none;
+    text-decoration: none;
+    color: inherit;
+}
+
+input,
+textarea,
+select,
+button {
+    font: inherit;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    font-size: 0;
+    display: block;
+    max-width: 100%;
+}

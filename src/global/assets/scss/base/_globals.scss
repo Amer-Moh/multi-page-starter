@@ -1,0 +1,44 @@
+// Global styles placeholder
+// Add global styles here
+section {
+    padding-block: var(--spacing-block);
+
+    header {
+        &.main-header {
+            border-bottom: 3px dashed var(--color-secondary);
+
+            h2 {
+                strong {
+                    transform: translateY(1.5rem);
+                    background-color: #fff;
+                    display: inline-block;
+                    padding-left: 1rem;
+                    ;
+                }
+            }
+
+            a {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+
+        }
+    }
+
+    .main-content {
+        padding-block: var(--inner-spacing);
+    }
+
+}
+
+.container {
+    width: 100%;
+    max-width: 120rem;
+    padding-inline: 1.5rem;
+    margin-inline: auto;
+
+    &.custom-bg-width {
+        max-width: min(100%, 117rem);
+    }
+}
